@@ -1,31 +1,404 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-  <head>
-    <meta charset="utf-8" />
-    
-    <link rel="icon" href="%PUBLIC_URL%/icon.png" /> 
-    
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#8E3EFA" />
-    <title>LeandraCR - Links</title>
-    <meta
-      name="description"
-      content="Centralize todos os meus links: Portfólio, WhatsApp, LinkedIn, GitHub e mais. Fale com LeandraCR."
-    />
-    <meta property="og:title" content="LeandraCR - Links Essenciais" />
-    <meta property="og:description" content="Acesse rapidamente meu portfólio, redes sociais e contato." />
-    <meta property="og:image" content="%PUBLIC_URL%/logo-leandracr-branca.png" />
-    <meta property="og:type" content="website" />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leandra Ramos · Desenvolvimento de sites</title>
+  <meta name="description" content="Portfólio de Leandra Ramos: desenvolvimento de sites, produto e design. Engenheira de Software formada pela PUC Minas.">
+  <meta property="og:title" content="Leandra Ramos · Desenvolvimento de sites">
+  <meta property="og:description" content="Sites, produtos digitais e design. Conheça meus projetos e minha trajetória.">
+  <meta property="og:image" content="assets/img/leandra.jpg">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="bg-shapes" aria-hidden="true">
+    <span class="shape shape--top"></span>
+    <span class="shape shape--mid"></span>
+    <span class="shape shape--left"></span>
+    <span class="glow glow--hero"></span>
+    <span class="glow glow--contact"></span>
+  </div>
 
-  </head>
-  <body>
-    <noscript>Você precisa habilitar o JavaScript para rodar este app.</noscript>
-    <div id="root"></div>
-  </body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="LeandraCR, voltar ao início">
+        <svg class="brand__logo" viewBox="-6 -6 166 176" aria-hidden="true">
+          <defs>
+            <linearGradient id="logoGradient" gradientUnits="userSpaceOnUse" x1="10" y1="0" x2="120" y2="165">
+              <stop offset="0" stop-color="#ff6a13"/>
+              <stop offset="0.55" stop-color="#c2349b"/>
+              <stop offset="1" stop-color="#5b1aff"/>
+            </linearGradient>
+          </defs>
+          <g fill="url(#logoGradient)" stroke="url(#logoGradient)" stroke-width="7" stroke-linejoin="round">
+            <polygon points="37,0 112,0 92,76 17,76"/>
+            <polygon points="114,33 154,33 143,76 103,76"/>
+            <polygon points="13,87 52,87 41,130 2,130"/>
+            <polygon points="64,87 139,87 119,162 44,162"/>
+          </g>
+        </svg>
+        <span class="brand__name">LeandraCR</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#sobre" class="nav__link">Sobre</a>
+        <a href="#projetos" class="nav__link">Projetos</a>
+        <a href="#servicos" class="nav__link">O que eu faço</a>
+        <a href="#trajetoria" class="nav__link">Trajetória</a>
+        <a href="https://github.com/LeandraCR" class="nav__icon" target="_blank" rel="noopener" aria-label="GitHub de Leandra">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+          <span class="nav__icon-label">GitHub</span>
+        </a>
+        <a href="#contato" class="btn btn--primary btn--sm">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <span class="status"><span class="status__dot"></span>Disponível para novos projetos</span>
+          <h1 class="hero__title">Oi, eu sou a Leandra. Crio <span class="gradient-text">sites e produtos digitais</span> que unem estética e propósito.</h1>
+          <p class="hero__text">Sou formada em Engenharia de Software pela PUC Minas e atuo em gestão de produto. Meu trabalho acontece no encontro entre código, design e estratégia, e o que me move é ver uma ideia virar algo que as pessoas gostam de usar.</p>
+          <div class="hero__actions">
+            <a href="#projetos" class="btn btn--primary">
+              Conhecer projetos
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#contato" class="btn btn--ghost">Vamos conversar</a>
+          </div>
+          <dl class="hero__facts">
+            <div><dt class="gradient-text">Nota máxima</dt><dd>no TCC · PUC Minas</dd></div>
+            <div><dt>Produto</dt><dd>Product Intern na Mundiale</dd></div>
+            <div><dt>20+ sites</dt><dd>no ar para clientes</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero__media reveal">
+          <span class="hero__shape hero__shape--a" aria-hidden="true"></span>
+          <span class="hero__shape hero__shape--b" aria-hidden="true"></span>
+          <div class="hero__frame">
+            <img src="assets/img/leandra.jpg" alt="Leandra sorrindo enquanto trabalha no notebook" class="hero__photo" width="768" height="1024">
+          </div>
+          <ul class="hero__badge" aria-label="Áreas em que atuo">
+            <li><span class="hero__badge-dot hero__badge-dot--orange"></span>Dev</li>
+            <li><span class="hero__badge-dot hero__badge-dot--magenta"></span>Produto</li>
+            <li><span class="hero__badge-dot hero__badge-dot--violet"></span>Design</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="container about">
+        <div class="about__intro reveal">
+          <span class="eyebrow">Sobre mim</span>
+          <h2 class="section__title">Antes do código, vem a conversa</h2>
+          <p class="section__text">Todo bom projeto começa por entender quem vai usar, o que precisa ser resolvido e como aquilo se encaixa na rotina de cada pessoa. Só depois chegam o layout e as linhas de código.</p>
+          <p class="section__text">Esse olhar vale tanto para o estúdio que quer deixar de marcar horário pelo direct quanto para o time de produto decidindo o que entra na próxima sprint.</p>
+        </div>
+        <div class="pillars">
+          <article class="pillar reveal">
+            <span class="pillar__icon pillar__icon--orange" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>
+            </span>
+            <h3>Desenvolvimento</h3>
+            <p>Interfaces responsivas com JavaScript, React e Node.js, pensadas para durar e fáceis de evoluir.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar__icon pillar__icon--magenta" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M17 15l2 2 3-4"/></svg>
+            </span>
+            <h3>Produto</h3>
+            <p>Histórias de usuário, sprints, roadmaps e indicadores, sempre de olho no que realmente gera valor.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar__icon pillar__icon--violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l2.5 5.5L20 11l-5.5 2.5L12 19l-2.5-5.5L4 11l5.5-2.5z"/></svg>
+            </span>
+            <h3>Design</h3>
+            <p>Identidade visual e interfaces criadas no Figma, com atenção à estética e à experiência.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">Projetos</span>
+            <h2 class="section__title">Projetos que já estão no ar</h2>
+          </div>
+          <p class="section__text section__text--narrow">Uma seleção de sites criados para negócios de verdade, cada um com a sua personalidade.</p>
+        </div>
+
+        <div class="projects">
+          <article class="project reveal">
+            <div class="project__preview">
+              <div class="browser">
+                <div class="browser__bar"><span></span><span></span><span></span><em>studiolaraboroni.com.br</em></div>
+                <img src="assets/img/lara-boroni.jpg" alt="Página inicial do site Studio Lara Boroni" loading="lazy">
+              </div>
+            </div>
+            <div class="project__body">
+              <ul class="tags"><li>Site com agendamento</li><li>Painel administrativo</li></ul>
+              <h3 class="project__title">Studio Lara Boroni</h3>
+              <p class="project__text">Site para um estúdio de nail design em BH, com agendamento online, página de cursos e um painel onde a Lara gerencia agenda, bloqueios, serviços, galeria e avaliações.</p>
+              <a href="https://studiolaraboroni.com.br/" class="link" target="_blank" rel="noopener">Visitar site <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__preview project__preview--b">
+              <div class="browser">
+                <div class="browser__bar"><span></span><span></span><span></span><em>studiomarileneramos.com.br</em></div>
+                <img class="browser__img--left" src="assets/img/marilene-ramos.jpg" alt="Página inicial do site Studio Marilene Ramos" loading="lazy">
+              </div>
+            </div>
+            <div class="project__body">
+              <ul class="tags"><li>Site com agendamento</li><li>Beleza e estética</li></ul>
+              <h3 class="project__title">Studio Marilene Ramos</h3>
+              <p class="project__text">Site elegante para um estúdio de beleza e estética, com apresentação dos serviços e agendamento online para as clientes marcarem o próprio horário.</p>
+              <a href="https://www.studiomarileneramos.com.br/" class="link" target="_blank" rel="noopener">Visitar site <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__preview project__preview--c">
+              <div class="browser">
+                <div class="browser__bar"><span></span><span></span><span></span><em>efitlisboa.com.br</em></div>
+                <img class="browser__img--left" src="assets/img/ediane-lisboa.jpg" alt="Página inicial do site Ediane Lisboa Nutricionista" loading="lazy">
+              </div>
+            </div>
+            <div class="project__body">
+              <ul class="tags"><li>Site com agendamento</li><li>Saúde e nutrição</li></ul>
+              <h3 class="project__title">Ediane Lisboa Nutricionista</h3>
+              <p class="project__text">Site para uma nutricionista, com as especialidades, avaliações de pacientes e agendamento de consultas direto pelo site.</p>
+              <a href="https://www.efitlisboa.com.br/" class="link" target="_blank" rel="noopener">Visitar site <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__preview project__preview--d">
+              <div class="browser">
+                <div class="browser__bar"><span></span><span></span><span></span><em>dmconfeitariaoficial.com</em></div>
+                <img src="assets/img/dm-confeitaria.jpg" alt="Página inicial do site DM Confeitaria" loading="lazy">
+              </div>
+            </div>
+            <div class="project__body">
+              <ul class="tags"><li>Site institucional</li><li>Gastronomia</li></ul>
+              <h3 class="project__title">DM Confeitaria</h3>
+              <p class="project__text">Site para uma confeitaria, com apresentação da marca, cardápio completo e depoimentos de clientes, num visual que valoriza cada doce.</p>
+              <a href="https://www.dmconfeitariaoficial.com/" class="link" target="_blank" rel="noopener">Visitar site <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            </div>
+          </article>
+        </div>
+
+        <a href="https://github.com/LeandraCR" class="github-cta reveal" target="_blank" rel="noopener">
+          <span class="github-cta__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+          </span>
+          <span class="github-cta__text">
+            <strong>Quer ver o código?</strong>
+            <span>Meus projetos pessoais e da faculdade estão no GitHub.</span>
+          </span>
+          <span class="github-cta__handle">github.com/LeandraCR</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="servicos">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <span class="eyebrow eyebrow--center">O que eu faço</span>
+          <h2 class="section__title">Sites sob medida, do <span class="gradient-text">primeiro rascunho</span> ao ar</h2>
+          <p class="section__text">Cada projeto começa por entender o seu negócio. A partir daí, cuido de tudo: design, desenvolvimento e publicação.</p>
+        </div>
+
+        <div class="services">
+          <article class="service reveal">
+            <span class="service__icon service__icon--orange" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 9h16M8 13h8M8 16h5"/></svg>
+            </span>
+            <h3>Landing page</h3>
+            <p>Uma página única e direta, com seu trabalho, fotos, contato e botão de WhatsApp.</p>
+          </article>
+          <article class="service service--highlight reveal">
+            <span class="service__icon service__icon--magenta" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4M9 15l2 2 4-4"/></svg>
+            </span>
+            <h3>Site com agendamento</h3>
+            <p>Seus clientes marcam horário direto pelo site, e você acompanha tudo por um painel próprio.</p>
+          </article>
+          <article class="service reveal">
+            <span class="service__icon service__icon--violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 4h3l2.5 11h10L21 7H7"/><circle cx="10" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>
+            </span>
+            <h3>Loja virtual</h3>
+            <p>Catálogo de produtos, carrinho e pagamento online para vender direto pelo site.</p>
+          </article>
+        </div>
+
+        <p class="services__note reveal">Tem uma ideia que não se encaixa em nenhum desses formatos? <a href="#contato" class="link link--inline">Me conta</a> e a gente pensa junto.</p>
+      </div>
+    </section>
+
+    <section class="section" id="trajetoria">
+      <div class="container journey">
+        <div class="journey__intro reveal">
+          <span class="eyebrow">Trajetória</span>
+          <h2 class="section__title">Da monitoria de programação à gestão de produto</h2>
+          <p class="section__text">Cada etapa trouxe uma camada nova: a base técnica, o olhar de design e a visão de produto.</p>
+          <div class="journey__actions">
+            <a href="assets/curriculo-leandra-ramos.pdf" class="btn btn--primary" download="Curriculo-Leandra-Costa-Ramos.pdf">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+              Baixar currículo
+            </a>
+            <a href="https://www.linkedin.com/in/leandra-costa-ramos-501462233/" class="link link--violet" target="_blank" rel="noopener">LinkedIn <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+            <a href="https://github.com/LeandraCR" class="link link--violet" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__marker timeline__marker--orange" aria-hidden="true"></span>
+            <span class="timeline__date">Fev 2026 — Atual</span>
+            <h3 class="timeline__title">Product Intern · Mundiale</h3>
+            <p class="timeline__text">Conduzo as dailies com o time de desenvolvimento, organizo as sprints e apoio a evolução dos produtos digitais. Escrevo histórias de usuário, documento regras de negócio, monto roadmaps e acompanho indicadores junto com PMs e devs.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__marker timeline__marker--gradient" aria-hidden="true"></span>
+            <span class="timeline__date">2023 — Atual</span>
+            <h3 class="timeline__title">LeandraCR · Freelancer</h3>
+            <p class="timeline__roles">Desenvolvedora Web</p>
+            <p class="timeline__text">Crio sites para pequenos negócios, com mais de 20 projetos no ar. Conduzo todo o processo, do levantamento de requisitos com o cliente à entrega: defino o escopo, desenho no Figma e desenvolvo em React.</p>
+            <a href="#projetos" class="link">Ver projetos <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__marker timeline__marker--magenta" aria-hidden="true"></span>
+            <span class="timeline__date">Set 2024 — Fev 2026</span>
+            <h3 class="timeline__title">Projeto Desenvolve</h3>
+            <p class="timeline__roles">Design &amp; Communication Analyst · a partir de abr 2025<br><span>Estagiária · Monitora de programação · set 2024</span></p>
+            <p class="timeline__text">Entrei como monitora de programação e fui efetivada como analista. Cuidei da identidade visual e dos materiais de comunicação da empresa, organizei processos e criei soluções para melhorar a experiência dos alunos.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__marker timeline__marker--violet" aria-hidden="true"></span>
+            <span class="timeline__date">2023 — 2026 · Formada</span>
+            <h3 class="timeline__title">Engenharia de Software · PUC Minas</h3>
+            <p class="timeline__text">Me formei em Engenharia de Software e fechei a graduação com um TCC desenvolvido em dupla com a Julia Vianna, sobre o efeito da engenharia de prompt na interpretação de requisitos por modelos de IA, com avaliação por métricas e testes estatísticos.</p>
+            <div class="award">
+              <span class="award__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"/></svg>
+              </span>
+              <span class="award__text">
+                <strong class="award__title">Nota máxima no TCC</strong>
+                <span class="award__desc">Engenharia de Prompt Aplicada à Análise e Interpretação de Requisitos e à Qualidade de Interfaces de Software</span>
+              </span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="habilidades">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">Habilidades</span>
+            <h2 class="section__title">Ferramentas e forma de trabalhar</h2>
+          </div>
+        </div>
+        <div class="skills">
+          <article class="skill reveal">
+            <span class="skill__bar skill__bar--a" aria-hidden="true"></span>
+            <h3>Produto &amp; Ágil</h3>
+            <ul class="tags"><li>Scrum</li><li>Kanban</li><li>Jira</li><li>Notion</li><li>Backlog</li><li>Histórias de usuário</li><li>Roadmap</li></ul>
+          </article>
+          <article class="skill reveal">
+            <span class="skill__bar skill__bar--b" aria-hidden="true"></span>
+            <h3>Desenvolvimento</h3>
+            <ul class="tags"><li>JavaScript</li><li>React</li><li>Node.js</li><li>MongoDB</li><li>Git</li><li>GitHub</li></ul>
+          </article>
+          <article class="skill reveal">
+            <span class="skill__bar skill__bar--c" aria-hidden="true"></span>
+            <h3>Design</h3>
+            <ul class="tags"><li>Figma</li><li>Identidade visual</li><li>UI de sites</li><li>Comunicação visual</li></ul>
+          </article>
+          <article class="skill reveal">
+            <span class="skill__bar skill__bar--d" aria-hidden="true"></span>
+            <h3>Colaboração</h3>
+            <ul class="tags"><li>Liderança</li><li>Comunicação</li><li>Organização</li><li>Pensamento analítico</li><li>Inglês intermediário</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contato">
+      <div class="container">
+        <div class="contact reveal">
+          <div class="contact__content">
+            <span class="eyebrow">Contato</span>
+            <h2 class="contact__title">Vamos <span class="gradient-text">conversar?</span></h2>
+            <p class="section__text">Tem um projeto em mente, uma oportunidade ou só quer trocar uma ideia? Vou adorar ouvir.</p>
+            <a href="https://wa.me/5533998529357" class="btn btn--primary" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c0 3 2.5 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1.2-.5-2.2-1.5-2.7-2.7l.8-1-1-2z"/></svg>
+              Enviar mensagem
+            </a>
+          </div>
+          <ul class="contact__list">
+            <li>
+              <a href="https://wa.me/5533998529357" class="contact__item" target="_blank" rel="noopener">
+                <svg class="icon--green" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c0 3 2.5 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1.2-.5-2.2-1.5-2.7-2.7l.8-1-1-2z"/></svg>
+                (33) 99852-9357
+              </a>
+            </li>
+            <li>
+              <a href="mailto:lee.ramss15@gmail.com" class="contact__item">
+                <svg class="icon--orange" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>
+                lee.ramss15@gmail.com
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/leandra-costa-ramos-501462233/" class="contact__item" target="_blank" rel="noopener">
+                <svg class="icon--blue" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+                Leandra Costa Ramos
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/LeandraCR" class="contact__item" target="_blank" rel="noopener">
+                <svg class="icon--white" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+                github.com/LeandraCR
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/leandra.engineer/" class="contact__item" target="_blank" rel="noopener">
+                <svg class="icon--pink" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="0.6"/></svg>
+                @leandra.engineer
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>Feito com café e cuidado por Leandra Ramos</span>
+      <span>Belo Horizonte, MG · © <span id="year"></span></span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
 </html>
